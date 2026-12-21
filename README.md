@@ -78,6 +78,7 @@ The ones with numbers behind them. Sorted by reach, not by recency.
 - **[Claude of Duty: VibeZone](https://claudeofduty.xyz)** / **[World of Claudecraft](https://worldofclaudecraft.com)** — See Hall of Fame.
 - **[1 in 8 Billion](https://vibegamedb.com/en/games/1-in-8-billion)** / **[Outrun 2026 (Amstrad CPC 6128)](https://vibegamedb.com/en/games/outrun-2026-amstrad-cpc)** — Trending on VibeGameDB, Claude / Claude Code.
 - **[Planet Opus 5.5](https://ohmyunicorn.com)** — A tiny planet an AI built in 14 minutes.
+- **[Bubble Ocean Friends](https://apps.apple.com/us/app/bubble-ocean-friends/id6835361966)** — Offline sea-creature adventure for ages 6–8 across 13 ocean zones and 64 stages with zero game-over screens and a spoken English, Japanese, and Korean Friend Book for 37 animals ([Google Play](https://play.google.com/store/apps/details?id=com.yong076.oceanfriends) · [Browser Preview](https://ocean-friends.vercel.app/)). Built with Claude Code and HTML5 Canvas.
 
 ### ChatGPT / Codex
 
