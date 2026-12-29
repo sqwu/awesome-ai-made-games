@@ -78,6 +78,7 @@ The ones with numbers behind them. Sorted by reach, not by recency.
 - **[Claude of Duty: VibeZone](https://claudeofduty.xyz)** / **[World of Claudecraft](https://worldofclaudecraft.com)** — See Hall of Fame.
 - **[1 in 8 Billion](https://vibegamedb.com/en/games/1-in-8-billion)** / **[Outrun 2026 (Amstrad CPC 6128)](https://vibegamedb.com/en/games/outrun-2026-amstrad-cpc)** — Trending on VibeGameDB, Claude / Claude Code.
 - **[Planet Opus 5.5](https://ohmyunicorn.com)** — A tiny planet an AI built in 14 minutes.
+- **[Keypad Era](https://xianliflc.github.io/java_port_games/index.en.html)** — Unofficial Godot ports of old Chinese Java phone games, playable in the browser, with bug fixes and new content. Claude and Grok wrote most of the port code. [Project README](https://github.com/xianliflc/java_port_games#english).
 
 ### ChatGPT / Codex
 
